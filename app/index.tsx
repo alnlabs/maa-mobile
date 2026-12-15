@@ -5,10 +5,10 @@ import { LABEL_DEFAULTS } from "@society/contract";
 export default function WelcomeScreen() {
   return (
     <View style={styles.root}>
-      <Text style={styles.product}>MAA</Text>
+      <Text style={styles.product}>MAA Community</Text>
       <Text style={styles.full}>My Apartment Association</Text>
       <Text style={styles.body}>
-        After you join a society, that society’s name leads the app. MAA stays in the background.
+        After you join a society, that society’s name leads the app. MAA Community stays in the background.
       </Text>
       <Link href="/home" style={styles.link}>
         Preview {LABEL_DEFAULTS.nav_home}

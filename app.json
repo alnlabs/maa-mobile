@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "MAA",
+    "name": "MAA Community",
     "slug": "maa",
     "scheme": "maa",
     "version": "0.1.0",
@@ -15,7 +15,7 @@
       "bundleIdentifier": "com.alnlabs.maa"
     },
     "extra": {
-      "product": "MAA",
+      "product": "MAA Community",
       "company": "ALN Labs"
     }
   }

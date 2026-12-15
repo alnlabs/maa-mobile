@@ -25,7 +25,7 @@ export default function HomePreview() {
           </View>
         ))}
       </View>
-      <Text style={styles.powered}>Powered by MAA · ALN Labs</Text>
+      <Text style={styles.powered}>Powered by MAA Community · ALN Labs</Text>
     </View>
   );
 }
